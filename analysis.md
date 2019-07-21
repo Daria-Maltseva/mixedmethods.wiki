@@ -1,6 +1,6 @@
 # MM analysis 
 
-[[Citation|citation]]
-[[WA|wa]]
-[[WK|wk]]
-[[WJ|wj]]
+[[Citation|citation]]    
+[[WA|wa]]    
+[[WK|wk]]    
+[[WJ|wj]]    
