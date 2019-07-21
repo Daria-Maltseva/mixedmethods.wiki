@@ -1,10 +1,9 @@
 # Cite.net 
 
-## Distribution of hits 
+## Distributions
+### Hits 
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019")
-
-### Hits 
 
 number<-read.table(file="DC1.clu", sep=",", header=FALSE, skip=2)$V1
 t<-table(number)
