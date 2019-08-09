@@ -37,7 +37,7 @@ works X authors  network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Mixed methods\Wo
 finished: Sun Jul 21 22:20:08 2019
 time used:  0:08:49.342000
 ```
-## ++ Additional search 
+# ++ Additional search July 22 - FINAL DATA 
 
 Added "mixed method* research" --> 3,196 records found, among them 1,652 duplicates, others are in the new base.     
 ```
