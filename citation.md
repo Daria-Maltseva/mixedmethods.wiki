@@ -2,6 +2,19 @@
 
 ## Distributions
 
+### Cumulative log 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis/Stage 3")
+d <- read.csv("./Cite_indegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+t
+x <- as.numeric(names(t))
+plot(x,t,log="xy",pch=16,cex=0.75,main="Cite input degrees / logs")
+len <- length(t)
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
+```
+
 ## Most cited works
 ```
 1	978	CRESWELL_J(2007):	Creswell J. W.	Designing and conducting mixed methods research	*****	2007
