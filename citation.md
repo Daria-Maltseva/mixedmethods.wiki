@@ -2,7 +2,7 @@
 
 ## Distributions
 
-### Cumulative log 
+### Cumulative log (from previous dataset) 
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis/Stage 3")
 d <- read.csv("./Cite_indegree.vec",header=FALSE,skip=1)$V1
@@ -13,6 +13,79 @@ plot(x,t,log="xy",pch=16,cex=0.75,main="Cite input degrees / logs")
 len <- length(t)
 z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
 plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
+```
+
+### Final dataset
+
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis")
+
+d <- read.csv("./Cite_Indegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+t
+x <- as.numeric(names(t))
+plot(x,t,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees / logs")
+len <- length(t)
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
+```
+
+```
+> setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis")
+> d <- read.csv("./Cite_Indegree.vec",header=FALSE,skip=1)$V1
+> t <- table(d)
+> t
+d
+     0      1      2      3      4      5      6      7      8      9     10     11     12     13 
+ 16505 438040  57994  16710   6814   3397   1969   1174    830    613    468    393    279    252 
+    14     15     16     17     18     19     20     21     22     23     24     25     26     27 
+   214    167    129    121    111     83     89     71     51     63     48     50     36     28 
+    28     29     30     31     32     33     34     35     36     37     38     39     40     41 
+    31     40     25     22     25     21     20     14     21     14     17     12     16     12 
+    42     43     44     45     46     47     48     49     50     51     52     53     54     55 
+    15     14     18     15     12     12      5     17      7      4      8      5      8      9 
+    56     57     58     59     60     61     62     63     64     65     66     67     68     69 
+     8      5      6      7      8     10      8      4      9      1      9      5      3      2 
+    70     71     72     73     74     75     76     77     78     79     80     81     82     83 
+     2      5      5      3      3      4      4      2      3      3      1      4      2      6 
+    84     85     86     87     88     90     91     92     93     94     95     98     99    100 
+     3      1      6      1      2      3      3      2      1      1      3      1      1      1 
+   102    103    104    106    107    110    111    112    113    114    116    118    119    120 
+     1      1      3      1      2      1      1      2      1      2      2      1      2      1 
+   121    122    123    125    126    127    128    129    130    133    136    138    139    140 
+     3      1      2      2      1      2      2      1      3      1      1      1      1      1 
+   141    142    143    144    146    148    152    154    157    158    161    163    166    167 
+     1      1      3      1      1      1      2      1      2      1      3      1      1      1 
+   169    170    171    175    176    179    181    186    188    191    202    206    219    222 
+     1      1      1      1      1      1      1      1      1      1      1      1      1      1 
+   224    231    233    247    250    259    260    261    269    274    277    296    309    326 
+     1      1      1      1      1      1      1      1      1      1      1      1      1      1 
+   368    392    409    438    444    448    484    557    559    643    657    675    908    991 
+     1      1      1      1      2      1      1      1      1      1      1      1      1      1 
+  1093   1104 
+     1      1 
+> x <- as.numeric(names(t))
+> plot(x,t,log="xy",pch=16,cex=0.75,main="Cite input degrees / logs")
+Warning message:
+In xy.coords(x, y, xlabel, ylabel, log) :
+  1 x value <= 0 omitted from logarithmic plot
+> len <- length(t)
+> z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+> plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
+Warning message:
+In xy.coords(x, y, xlabel, ylabel, log) :
+  1 x value <= 0 omitted from logarithmic plot
+> plot(x,t,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees / logs")
+Warning message:
+In xy.coords(x, y, xlabel, ylabel, log) :
+  1 x value <= 0 omitted from logarithmic plot
+> len <- length(t)
+> z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+> plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
+Warning message:
+In xy.coords(x, y, xlabel, ylabel, log) :
+  1 x value <= 0 omitted from logarithmic plot
+> 
 ```
 
 ## Most cited works
