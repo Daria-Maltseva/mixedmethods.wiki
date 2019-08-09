@@ -65,3 +65,4 @@ finished: Mon Jul 22 13:09:01 2019
 time used:  0:15:40.116000
 ***
 ```
+In my folder, it is stored: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Mixed methods\Data\2019_FINAL DATASET
