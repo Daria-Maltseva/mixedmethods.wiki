@@ -88,7 +88,7 @@ In xy.coords(x, y, xlabel, ylabel, log) :
 > 
 ```
 
-## Most cited works
+## Most cited works (old)
 ```
 1	978	CRESWELL_J(2007):	Creswell J. W.	Designing and conducting mixed methods research	*****	2007
 2	957	CRESWELL_J(2011):	Creswell J. W.	Best Practices for Mixed Methods Research in the Health Sciences	*****	2011
@@ -115,6 +115,10 @@ In xy.coords(x, y, xlabel, ylabel, log) :
 25	227	GREENE_J(2007):	Greene, Jennifer C	 Mixed methods in social inquiry	*****	2007
 28	212	BRYMAN_A(2006)6:97	Bryman, Alan	 Integrating quantitative and qualitative research: how is it done?	*****	2006
 30	198	CRESWELL_J(2013):	Morgan, DL	 Paradigms Lost and Pragmatism Regained Methodological Implications of Combining Qualitative and Quantitative Methods	J MIX METHOD RES	2007
+```
+
+## Most cited works - FINAL dataset
+```
 ```
 
 ## Boundary Cite 
