@@ -37,3 +37,31 @@ works X authors  network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Mixed methods\Wo
 finished: Sun Jul 21 22:20:08 2019
 time used:  0:08:49.342000
 ```
+## ++ Additional search 
+
+Added "mixed method* research" --> 3,196 records found, among them 1,652 duplicates, others are in the new base.     
+```
+>>> End of processing of WoS file
+number of works      =  547407
+number of authors    =  221478
+number of journals   =  34122
+number of keywords   =  16481
+number of records    =  19821
+number of duplicates =  1652
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+```
+*** FILES:
+year of publication partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\Year.clu
+described / cited only partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\DC.clu
+number of pages vector: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\NP.vec
+citation network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\Cite.net
+works X journals network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\WJ.net
+works X keywords network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\WK.net
+works X authors  network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/WoS2Pajek Data with EXTRA 3rd/Additional search from July 2019/July 22 Mix\WA.net
+finished: Mon Jul 22 13:09:01 2019
+time used:  0:15:40.116000
+***
+```
