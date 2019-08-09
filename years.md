@@ -207,15 +207,3 @@ Nonlinear regression model
 Number of iterations to convergence: 8 
 Achieved convergence tolerance: 1.261e-06
 ```
-### Cumulative log 
-```
-setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis/Stage 3")
-d <- read.csv("./Cite_indegree.vec",header=FALSE,skip=1)$V1
-t <- table(d)
-t
-x <- as.numeric(names(t))
-plot(x,t,log="xy",pch=16,cex=0.75,main="Cite input degrees / logs")
-len <- length(t)
-z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
-plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="Cite input degrees cumulative / logs")
-```
