@@ -88,6 +88,46 @@ In xy.coords(x, y, xlabel, ylabel, log) :
 > 
 ```
 
+## Network simplificatin 
+```
+==============================================================================
+1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Mixed methods\Data\2019_FINAL DATASET\Cite.net (547407)
+==============================================================================
+Number of vertices (n): 547407
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                772665              0
+----------------------------------------------------------
+Number of loops                          30              0
+Number of multiple lines               3130              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00000258
+Average Degree = 2.82300007
+```
+Remove loops     
+Remove - multiple lines - single line 
+`Simplification (Single line)` 
+```
+==============================================================================
+4. Simplification (Single Line) of N3 (547407)
+==============================================================================
+Number of vertices (n): 547407
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                769508              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00000257
+Density2 [no loops allowed] = 0.00000257
+Average Degree = 2.81146569
+```
+
 ## Most cited works (old)
 ```
 1	978	CRESWELL_J(2007):	Creswell J. W.	Designing and conducting mixed methods research	*****	2007
