@@ -350,7 +350,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum    547407    1.1127
 ```
-## Boundary Cite 
+## Boundary Cite - old
 Simplify network 
 ```
   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
@@ -405,5 +405,204 @@ Max (First, Second)
 1-30    
 Multiply by 100 for pic    
 
+# Main path analysis FINAL data 
+## Boundary
+
+Simplified network    
+Indegree partition - we choose 3 and more:    
+```
+==============================================================================
+9. Input Degree Partition of N4 (547407)
+==============================================================================
+Dimension: 547407
+The lowest value:     0
+The highest value: 1069
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     16529    3.0195     16529    3.0195 HILL_M(2018)34:71
+         1    439109   80.2162    455638   83.2357 ABBOTT_L(2015)26:340
+         2     57270   10.4621    512908   93.6977 BRASHERS_D(2004)16:305
+         3     16512    3.0164    529420   96.7141 CHESNEY_M(1999)42:1162
+         4      6753    1.2336    536173   97.9478 KALICHMA_S(2003)26:315
+         5      3358    0.6134    539531   98.5612 LANGFORD_C(1997)25:95
+```
+Partition - Binarize partition - 3-*
+```
+==============================================================================
+12. Binarized C9 [3-*] (547407)
+==============================================================================
+Dimension: 547407
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    512908   93.6977    512908   93.6977 ABBOTT_L(2015)26:340
+         1     34499    6.3023    547407  100.0000 CHESNEY_M(1999)42:1162
+ ----------------------------------------------------------------
+       Sum    547407  100.0000
+```
+DC.clu 
+```
+==============================================================================
+6. DCbin (547407)
+==============================================================================
+Dimension: 547407
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    529238   96.6809    529238   96.6809 ABBOTT_L(2015)26:340
+         1     18169    3.3191    547407  100.0000 HILL_M(2018)34:71
+ ----------------------------------------------------------------
+       Sum    547407  100.0000
+```
+Binarized + DC partitions   
+Max (First, Second)
+```
+==============================================================================
+13. Max of C6 and C12 (547407)
+==============================================================================
+Dimension: 547407
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    495661   90.5471    495661   90.5471 ABBOTT_L(2015)26:340
+         1     51746    9.4529    547407  100.0000 CHESNEY_M(1999)42:1162
+ ----------------------------------------------------------------
+       Sum    547407  100.0000
+```
+Saved as `Boundary.clu`
+Operations - Network + Partition - Export 
+```
+==============================================================================
+5. Extracting N4 according to C13 [1] (51746)
+==============================================================================
+Number of vertices (n): 51746
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                219131              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00008184
+Density2 [no loops allowed] = 0.00008184
+Average Degree = 8.46948556
+```
+`CiteB.net`
+
+## Aciclicity 
+```
+==============================================================================
+15. Strong Components of N5 [>=2] (51746, comp.=16)
+==============================================================================
+Dimension: 51746
+The lowest value:   0
+The highest value: 16
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     51709   99.9285     51709   99.9285 CHESNEY_M(1999)42:1162
+         1         4    0.0077     51713   99.9362 FETTERS_M(2013)48:2134
+         2         5    0.0097     51718   99.9459 BROWNSON_R(2012)43:S271
+         3         2    0.0039     51720   99.9498 ROHLFING_I(2018)47:37
+         4         2    0.0039     51722   99.9536 PETTICRE_M(2013)66:1230
+         5         2    0.0039     51724   99.9575 MCINNES_S(2015)15:437
+         6         2    0.0039     51726   99.9613 YEH_C(2007)35:369
+         7         2    0.0039     51728   99.9652 WATSON_S(2013)38:95
+         8         2    0.0039     51730   99.9691 MOORTGAT_J(2012)48:2011WR011736
+         9         2    0.0039     51732   99.9729 SCANLAN_T(2003)25:377
+        10         2    0.0039     51734   99.9768 COOPER_S(2007)24:630
+        11         2    0.0039     51736   99.9807 HEYVAERT_M(2014)27:493
+        12         2    0.0039     51738   99.9845 GAMBREL_L(2015)41:25
+        13         2    0.0039     51740   99.9884 CLASSEN_S(2006)22:99
+        14         2    0.0039     51742   99.9923 ROMERO_D(2012)37:995
+        15         2    0.0039     51744   99.9961 KORTZ_K(2011)474:171
+        16         2    0.0039     51746  100.0000 BIKOS_L(2007)34:28
+ ----------------------------------------------------------------
+       Sum     51746  100.0000
+
+```
+`StrongComp.net` - 37 nodes 
+
+```
+==============================================================================
+7. Preprint Transformation of N5 (51783)
+==============================================================================
+Number of vertices (n): 51783
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                219183              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00008174
+Density2 [no loops allowed] = 0.00008174
+Average Degree = 8.46544233
+```
+
+Traversal weights - Search path count    
+```
+==============================================================================
+Citation Weights: Search Path Count (SPC)
+==============================================================================
+ Working...
+Flow = 464793497
+Weights of arcs and weights of vertices normalized by: 464793497
+ Time spent:  0:00:00
+```
+
+### Main path 
+Global search - Standart    
+```
+==============================================================================
+9. Standard Global Main Path of N8 (29)
+==============================================================================
+Number of vertices (n): 29
+```
+`MainPath.net`
+For picture: values of lines are multiplied by 10 
+
+### Key Routes
+Global search - Key Routes [1-30]
+```
+==============================================================================
+14. Key-Route Global Main Path [1-30] of N8 (43)
+==============================================================================
+Number of vertices (n): 43
+```
+Interesting situation with Fetters: two nodes became connected to each other, even though there are no loops in the original network:      
+```
+Input: FETTERS_M(2013)48:2134
+Possible Matching: FETTERS_M(2013)48:2134 (150)
+
+Input: FETTERS_M(2013)48:2134
+Possible Matching: =FETTERS_M(2013)48:2134 (51747)
+```
+
+
+
+
+    
 
 
