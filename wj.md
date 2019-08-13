@@ -122,11 +122,11 @@ Place of J MIX METHOD RES - 547433 =  403 (75th place)
 ## Reduced network 
 
 WJ
-Info: Rows=547407, Cols=34122
-Make constant partition with the 2nd number (34122) (value = 1)
-Open DC.clu - 1st partition
-Constant partition - 2nd partition
-Fuse partitions
+Info: Rows=547407, Cols=34122    
+Make constant partition with the 2nd number (34122) (value = 1)    
+Open DC.clu - 1st partition   
+Constant partition - 2nd partition   
+Fuse partitions    
 
 ```
 ==============================================================================
@@ -147,7 +147,7 @@ Frequency distribution of cluster values:
        Sum    581529  100.0000
 ```
 
-Extract subnetwork according to partition
+Extract subnetwork according to partition    
 
 ```
 ==============================================================================
@@ -174,7 +174,7 @@ Average Degree = 0.70233883
 ```
 
 Network - 2-mode networks - Partition into 2 modes.     
-(We see that we have reduced N of works and all the journals)    
+(We see that we have reduced N of works and all the journals)      
 
 ```
 ==============================================================================
