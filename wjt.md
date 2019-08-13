@@ -18,7 +18,7 @@ We use `WJr.net`and `DC1.clu`.
 WJr network should be simplified: line values = 1.
 (!) Be sure that these are saved without BOM, do not have [] characters (replace them with empty space), and saved in .net and .clu formats.  
 
-###############################
+###############################      
 We (might) need to remove 18170. *****    
 WJr (22306)      
 ```
@@ -66,7 +66,7 @@ Frequency distribution of cluster values:
        Sum     22305  100.0000
 ```
 
-###############################
+###############################       
 But then I thought that probaby we do not need to remove ***** - they can show the number of books published. 
 
 ## Analysis 
