@@ -396,17 +396,17 @@ Average Degree = 2.79211844
 ## Not normalized JCJ
 
 Counting
-JCJ = t(WJr) * CiteR * WJr
+JCJ = t(WJr) * CiteR * WJr     
 
-WJr - Transpose 2-mode
-CiteR - 1 mode to 2-mode
-Select Transposed
-Select CiteR 2-mode
-Multiply
-Select WJr - as 2nd 
-Multiply
+WJr - Transpose 2-mode    
+CiteR - 1 mode to 2-mode    
+Select Transposed     
+Select CiteR 2-mode     
+Multiply    
+Select WJr - as 2nd     
+Multiply    
 
-`JCJ.net`
+`JCJ.net`    
 
 ```
 ==============================================================================
