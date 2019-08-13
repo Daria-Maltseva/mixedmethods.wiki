@@ -119,6 +119,33 @@ Highest values:
 Sum (all values):                    547601.0000
 ```
 Place of J MIX METHOD RES - 547433 =  403 (75th place) 
+
+### Plot 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis/Journals")
+
+number<-read.table(file="WJn_Indegree.vec", sep=",", header=FALSE, skip=1)
+t<-table(number)
+head(t)
+t
+length (t)
+names(t)
+articles <- as.integer(names(t))
+typeof(articles)
+length(articles)
+x <- articles[2:387]
+y <- as.vector(t[2:387]
+xt <- c(1,5,10,50,100,500, 1000, 2000, 2500)
+plot (x,y,log="xy",pch=16, xlab="N of works", ylab="N of journals", main="N of works per journal")
+axis(side=1,at=xt, labels=xt)
+```
+```
+> head(t)
+number
+     0      1      2      3      4      5 
+547407  18156   4353   2218   1346    875 
+```
+
 ## Reduced network 
 
 WJ
@@ -348,6 +375,29 @@ Highest values:
         60     18206                     31.0000   BMJ QUAL SAF
 --------------------------------------------------------
 Sum (all values):                     18363.0000
+```
+
+### Plot in R 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Mixed methods/Analysis/Journals")
+
+number<-read.table(file="WJr_Indegree.vec", sep=",", header=FALSE, skip=1)
+t<-table(number)
+head(t)
+t
+length (t)
+names(t)
+articles <- as.integer(names(t))
+typeof(articles)
+length(articles)
+x <- articles[2:70]
+y <- as.vector(t[2:70])
+plot (x,y,log="xy",pch=16, xlab="N of works", ylab="N of journals", main="N of works per journal")
+```
+```
+number
+    0     1     2     3     4     5 
+18169  1841   695   422   259   186 
 ```
 
 # Citations between journals 
