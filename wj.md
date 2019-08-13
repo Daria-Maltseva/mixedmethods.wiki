@@ -1,6 +1,6 @@
 # Journals analysis 
 
-## WK distributions
+## WJ distributions
 
 WJ 
 ```
