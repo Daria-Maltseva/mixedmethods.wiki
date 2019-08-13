@@ -13,6 +13,8 @@ Then File -- Open -- choose `start.py` - Run module
 ==== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\start.py ====
 >>> 
 ```
+(!) Charts folder - should include special files (copied from other analysis) 
+
 ## Files preparation 
 We use `WJr.net`and `DC1.clu`.  
 WJr network should be simplified: line values = 1.
@@ -74,7 +76,7 @@ Binarized outdegree partition [1-*]
 Selected both    
 Partitions - Max   
 Operations - Network + Partition - Extract   
-The result is: 
+The result is (303 cases were deleted): 
 ```
 ==============================================================================
 Info on 2-Mode Network 51. Extracting N48 according to C58 [1-*] (22002)
@@ -94,7 +96,8 @@ Density [2-Mode] = 0.00024200
 Average Degree = 1.62548859
 ```
 Outdegree:   
-```==============================================================================
+```
+==============================================================================
 60. Output Degree Partition of N51 (22002)
 ==============================================================================
 Dimension: 22002
@@ -166,13 +169,47 @@ I made a subnetwork, looked at the indegree:
         29        35                      1.0000   SUSTAIN PROD CONSUM
         30        32                      1.0000   ESTUD DEMOGR URBANOS
 ```
+The result is `WJsr+.net` (22002) - Rows=17866, Cols=4136     
+Output: 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      4136   18.7983      4136   18.7983 J ASSOC NURSE AIDS C
+         1     17851   81.1335     21987   99.9318 HILL_M(2018)34:71
+         2        15    0.0682     22002  100.0000 NEWLIN_K(2010)59:A282
+ ----------------------------------------------------------------
+       Sum     22002  100.0000
+```
+I decided not to take into consideration these 15 cases (1 was deleted, as written above).
+###############################   
+DC1.clu - should be of the same size 
+Selected: 
+`DC1.clu`  as 1st 
+Cinstant partition - 4136 of 1 - as 2nd    
+Fuse partitions  
+Binarize - 0-2019 
+```
+==============================================================================
+77. Binarized C76 [0-2019] (22305)
+==============================================================================
+Dimension: 22305
+The lowest value:  0
+The highest value: 1
 
+Frequency distribution of cluster values:
 
-
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      4136   18.5429      4136   18.5429     18170
+         1     18169   81.4571     22305  100.0000         1
+ ----------------------------------------------------------------
+       Sum     22305  100.0000
+```
+DC.clu - 18169
 
 
 ## Analysis 
-In the directory we need to provide `WJr.net`and `DC1.clu`. 
+In the directory we need to provide `WJsr+.net`and `DC1.clu`. 
 `start.py` - open with IDLE - Run module    
 ```
 Python 3.6.6 (v3.6.6:4cf1f54eb7, Jun 27 2018, 03:37:03) [MSC v.1900 64 bit (AMD64)] on win32
@@ -204,7 +241,6 @@ In `start.py`: File - Open file - `MakeTime.py` - Run module
 >>> 
  RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Mixed methods\Analysis\Journals\Temporal\MakeTimeWJ.py 
 started:  Tue Aug 13 16:51:25 2019 
-
 
 converted to cumulative TN:  Tue Aug 13 16:51:41 2019 
 time used:  0:00:15.285279
