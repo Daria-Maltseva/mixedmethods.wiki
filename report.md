@@ -5,7 +5,9 @@ Our report is in Overleaf (LaTeX)
 Useful links: 
 https://mmira.wildapricot.org/
 
-Articles:     
+Articles:    
+ 
+Development:    
 
 * Creswell, J. W. (2009). Editorial: Mapping the field of mixed methods research. Journal of Mixed Methods Research, 3(2), 95-108. https://doi.org/10.1177/1558689808330883 [Link](https://journals.sagepub.com/doi/10.1177/1558689808330883)
 
@@ -15,4 +17,10 @@ Articles:
 
 * O'Cathain, A., Murphy, E., & Nicholl, J. (2007). Integration and publications as indicators of" yield" from mixed methods studies. Journal of mixed methods research, 1(2), 147-163. [Link](https://journals.sagepub.com/doi/pdf/10.1177/1558689806299094)
 
+* Molina-Azorin, J. F. (2011). The use and added value of mixed methods in management research. Journal
+of Mixed Methods Research, 5(1), 7-24. [Link](https://journals.sagepub.com/doi/pdf/10.1177/1558689810384490) 
+
+* Hart, L., Smith, S., Swars, S., & Smith, M. (2009). An examination of research methods in mathematics education (1995-2005). Journal of Mixed Methods Research, 3(1), 26-41. [Link](https://www.researchgate.net/publication/238782602_An_Examination_of_Research_Methods_in_Mathematics_Education_1995-2005)
+
+Other: 
 * Margarete Sandelowski (2013) Unmixing Mixed‐Methods Research First published. https://doi.org/10.1002/nur.21570 [Link](https://onlinelibrary.wiley.com/doi/full/10.1002/nur.21570) 
