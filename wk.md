@@ -225,3 +225,4 @@ Frequency distribution of cluster values:
         29        39    0.2366     14806   89.8368       176
         30        43    0.2609     14849   90.0977       223
 ```
+This means that 46.7% of words are presented only once, 12.5% -- twice, etc... In general, 90% of keywords are presented only in 30 journals (= 30 times). 
