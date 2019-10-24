@@ -226,3 +226,23 @@ Frequency distribution of cluster values:
         30        43    0.2609     14849   90.0977       223
 ```
 This means that 46.7% of words are presented only once, 12.5% -- twice, etc... In general, 90% of keywords are presented only in 30 journals (= 30 times). 
+
+## Networks of keywords co-occurence 
+### Regular 
+WKr    
+Transpose, choose as 1st netw   
+WKr - choose as 2nd    
+Multiply    
+`KK`
+
+Arcs to Edges, Bidirected only, MIN Get loops --- Remove loops ---> KKc (cleaned)
+
+Loops (+50):    
+
+Look at line values        
+Remove lines with values lower then (2000)     
+Got the network of 56 nodes         
+
+Islands [2, 50]     
+
+### Normalized     
