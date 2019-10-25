@@ -254,8 +254,8 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.01037618
 Average Degree = 342.01965900
 ```
-Get loops --- Remove loops ---> KKc (cleaned)
-Arcs to Edges, Bidirected only, MIN  
+Get loops --- Remove loops ---> `KKc`     
+Arcs to Edges, Bidirected only, MIN  ---> `KK_clean`     
 ```
 ==============================================================================
 7. Bidirected Arcs to Edges (MIN) of N6 (16481)
@@ -277,13 +277,128 @@ Density1 [loops allowed]    = 0.01031550
 Density2 [no loops allowed] = 0.01031613
 Average Degree = 170.00982950
 ```
+Islands [2, 50]: pairs of nodes + 50; [2, 100]: pairs of nodes + 100  
+[5,100]: 1 island of 100 nodes    
+Link cut:      
+Remove lines with values lower then (600) = 38 nodes  
+(411) = 76 nodes   
+(400) = 78 nodes 
+(350) = 92 nodes 
 
-Islands [2, 50]       
+Remove `mix` and `method`(34, 37)
+Islands [5,100] = 99 nodes          
+Link cut: 
+(350) = 77 nodes 
+(300) = 95 nodes 
 
-Look at line values        
-Remove lines with values lower then (2000)     
-Got the network of 56 nodes         
+### Normalized
 
-Islands [2, 50]     
+`WKr`
+2-Mode Network: Rows=18169, Cols=16481
+Play macro norm2.mcr (18169)
 
-### Normalized     
+Normalized network -- Transpose 2-mode -- Choose it as 1st  
+Normalized - as 2nd     
+Multiply
+`KKnorm` network 
+```
+==============================================================================
+19. KK_norm (16481)
+==============================================================================
+Number of vertices (n): 16481
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1        2818413              0
+----------------------------------------------------------
+Total number of lines               2818413              0
+----------------------------------------------------------
+Number of loops                       16481              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.01037618
+Average Degree = 342.01965900
+```
+Arcs to Edges --> Bidirected only - MIN    
+Loops - Get loops - Remove loops    
+`21. KK_norm_clean no loops (16481)`
+
+Line cut: 1.7 = 30, 1 = 66, 0.85 = 82 nodes 
+Islands: [2, 200] = 1 island of 200 nodes, several -- of 3 nodes, a lot -- of 2 nodes; [5,200] = 1 island of 200 nodes. 
+[5,100] = 1 island of 100 (saved as `KK_norm_(100 nodes)`) 
+-----
+Then tried: 
+`mix` and `method` = 34 and 37 -- delete the line (still 1 island of 200)    
+`mix` and `method` = 34 and 37 -- remove the nodes  (still 1 island of 200)    
+[5,100]: 1 island of 100 nodes 
+
+### Newman normalized 
+`WKr`
+play macro2p.mcr (Newmans normalization) [18169] - number of works 
+
+1) Normalized network N (previous) -- Transposed 
+2) Newman normalized network N'
+Multiply     
+`KK_norm_newman`
+```
+==============================================================================
+40. KK_norm_newman (16481)
+==============================================================================
+Number of vertices (n): 16481
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1        2818413              0
+----------------------------------------------------------
+Total number of lines               2818413              0
+----------------------------------------------------------
+Number of loops                       16481              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.01037618
+Average Degree = 342.01965900
+```
+Remove loops 
+Arcs to Edges - Bidirected - SUM
+`KK_norm_newman_clean`
+```
+==============================================================================
+42. KK_norm_newman_clean (16481)
+==============================================================================
+Number of vertices (n): 16481
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0        1400966
+----------------------------------------------------------
+Total number of lines                     0        1400966
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.01031550
+Density2 [no loops allowed] = 0.01031613
+Average Degree = 170.00982950
+```
+line cut: 
+Islands: [2,200]: 81 island, 1 of 3, 1 of 200, others of 2; [5,75]: 1 of 75 
+[5,100] = 1 island of 100 nodes  (saved as `KK_norm_newman(100 nodes)`) 
+
+----
+Try to remove `mix` and `method` 
+```
+==============================================================================
+45. Removing vertices [34,37] from N42 (16479)
+==============================================================================
+Number of vertices (n): 16479
+```
+Islands: [2,200]: 2, 3, and 200; [5,100]: 1 island of 100 (saved as `KK_norm_newman_w34-37(100 nodes)`) 
+
+!!! I guess, for now this is the best results are without 'mix` and 'method` in both normalized networks
+
