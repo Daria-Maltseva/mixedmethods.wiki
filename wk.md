@@ -234,10 +234,51 @@ Transpose, choose as 1st netw
 WKr - choose as 2nd    
 Multiply    
 `KK`
+```
+==============================================================================
+5. KK (16481)
+==============================================================================
+Number of vertices (n): 16481
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1920983              0
+Number of lines with value#1         897430              0
+----------------------------------------------------------
+Total number of lines               2818413              0
+----------------------------------------------------------
+Number of loops                       16481              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-Arcs to Edges, Bidirected only, MIN Get loops --- Remove loops ---> KKc (cleaned)
+Density [loops allowed] = 0.01037618
+Average Degree = 342.01965900
+```
+Get loops --- Remove loops ---> KKc (cleaned)
+Arcs to Edges, Bidirected only, MIN  
+```
+==============================================================================
+7. Bidirected Arcs to Edges (MIN) of N6 (16481)
+==============================================================================
+Number of vertices (n): 16481
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0         956644
+Number of lines with value#1              0         444322
+----------------------------------------------------------
+Total number of lines                     0        1400966
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-Loops (+50):    
+Density1 [loops allowed]    = 0.01031550
+Density2 [no loops allowed] = 0.01031613
+Average Degree = 170.00982950
+```
+
+Islands [2, 50]       
 
 Look at line values        
 Remove lines with values lower then (2000)     
