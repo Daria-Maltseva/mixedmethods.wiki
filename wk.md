@@ -404,7 +404,8 @@ Islands: [2,200]: 2, 3, and 200; [5,100]: 1 island of 100 (saved as `KK_norm_new
 
 # Keywords for Journals
 
-reduced networks `nJWr` x `nWKr` = `JK`     
+### Network construction 
+reduced networks `nJWr` x `nWKr` = `JK`        
 
 ```
 ==============================================================================
@@ -442,7 +443,6 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00125290
 Average Degree = 21.65494949
 ```
-
 Normalized both with norm2.mcr (choose number of rows = 18169)
 Transposed `WJr_N'` - as 1st
 `WKr_N` - as 2nd
@@ -469,8 +469,6 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00369225
 Average Degree = 24.41519135
 ```
-# Keywords for chosen journals
-
 ### Shrinking journals 
 ```
 BMJ Open - 2003
@@ -562,7 +560,8 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00369263
 Average Degree = 24.40824642
 ```
-### Number of keywords by journals - all degree 
+### Number of keywords by journals
+All degree     
 ```
 ==============================================================================
 60. Extracting from V59 vertices determined by C99 [1] (4134)
@@ -608,7 +607,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    251588.0000
 ```
-Weighted indegree
+Weighted alldegree
 ```
 ==============================================================================
 62. Extracting from V61 vertices determined by C99 [1] (4134)
