@@ -84,3 +84,5 @@ or
 ```
 TS=("mixed methods") OR TS=("mixed-methods") OR TS=("mixed methodology") OR TS=("mixed-methodology") OR TS=("mixed research") OR TS=("mixed method* research") and Computer Science Artificial Intelligence or Computer Science Cybernetics or Computer Science Information Systems or Computer Science Interdisciplinary Applications or Computer Science Software Engineering or Computer Science Theory Methods or Mathematics Applied or Mathematics or Mathematics Interdisciplinary Applications or Engineering Civil or Engineering Electrical Electronic or Engineering Environmental or Engineering Industrial or Engineering Multidisciplinary or Engineering Aerospace or Engineering Chemical or Engineering Biomedical or Engineering Manufacturing or Engineering Geological or Engineering Mechanical or Energy Fuels or Computer Science Hardware Architecture or Engineering Petroleum (Исключить – Категории Web of Science)
 ```
+Link to this search: 
+https://www.webofscience.com/wos/woscc/summary/376a2028-bb9d-48f3-8b9a-05725761bcd6-2dd52e36/relevance/1
