@@ -1,3 +1,12 @@
+# Additional search by 2022
+All publications on our keywords with excluded WC = engineering, mathematics, computer science (all possible variations) = 45,967 publications (49,033 without exclusion of the categories)
+```
+TS=("mixed methods") OR TS=("mixed-methods") OR TS=("mixed methodology") OR TS=("mixed-methodology") OR TS=("mixed research") OR TS=("mixed method* research") and Computer Science Artificial Intelligence or Computer Science Cybernetics or Computer Science Information Systems or Computer Science Hardware Architecture or Computer Science Interdisciplinary Applications or Computer Science Software Engineering or Computer Science Theory Methods or Energy Fuels or Engineering Aerospace or Engineering Biomedical or Engineering Chemical or Engineering Civil or Engineering Electrical Electronic or Engineering Environmental or Engineering Geological or Engineering Industrial or Engineering Manufacturing or Engineering Mechanical or Engineering Multidisciplinary or Engineering Petroleum or Mathematical Computational Biology or Mathematics or Mathematics Applied or Mathematics Interdisciplinary Applications (Исключить – Категории Web of Science)`
+```
+For 2019 - 2022 = 24,658 publications on the keywords, 23,411 publications with the exclusion of these categories: 
+```
+TS=("mixed methods") OR TS=("mixed-methods") OR TS=("mixed methodology") OR TS=("mixed-methodology") OR TS=("mixed research") OR TS=("mixed method* research") and Computer Science Artificial Intelligence or Computer Science Cybernetics or Computer Science Information Systems or Computer Science Interdisciplinary Applications or Computer Science Software Engineering or Computer Science Theory Methods or Mathematics Applied or Mathematics or Mathematics Interdisciplinary Applications or Engineering Civil or Engineering Electrical Electronic or Engineering Environmental or Engineering Industrial or Engineering Multidisciplinary or Engineering Aerospace or Engineering Chemical or Engineering Biomedical or Engineering Manufacturing or Engineering Geological or Engineering Mechanical or Energy Fuels or Computer Science Hardware Architecture or Engineering Petroleum (Исключить – Категории Web of Science)
+```
 # First search, March 2018: 
 ```
 TOPIC: ("mixed methods") OR TOPIC: ("mixed-methods") OR TOPIC: ("mixed research") OR TOPIC: ("mixed methodology") OR TOPIC: ("mixed-methodology")
