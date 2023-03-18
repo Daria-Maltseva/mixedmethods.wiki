@@ -87,3 +87,10 @@ TS=("mixed methods") OR TS=("mixed-methods") OR TS=("mixed methodology") OR TS=(
 Link to this search: 
 https://www.webofscience.com/wos/woscc/summary/376a2028-bb9d-48f3-8b9a-05725761bcd6-2dd52e36/relevance/1
 The data are strored in O:\ANR HSE\ANR Projects\Mixed methods\Data\2022_Extra Data since 2018
+
+# Extra data collected with Vlado Batagelj 
+Stored in: O:\ANR HSE\ANR Projects\Mixed methods\Data\2022_Extra data 2022
+
+# Final 2023 
+O:\ANR HSE\ANR Projects\Mixed methods\Data\2023_Data upd
+File "2023_clean+upd.txt"
