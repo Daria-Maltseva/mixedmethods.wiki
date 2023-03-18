@@ -1,6 +1,7 @@
 # Mixed methods 2018 --> 2019 
 
-[[Data|data]]    
+[[Data collection|data]]   
+[[Networks creation|nets]]     
 [[Analysis|analysis]]    
 [[Report|report]]    
 
