@@ -55,3 +55,32 @@ Input degree partition
 Binarized partition      
 Partition - Max of 2 partitions (First, Second)      
 Save as `WKr.net`
+
+# Boundary network 
+
+Partition - Indegree     
+Treshhold = 2     
+Partition - Binarize Partition - [3-*]
+Partition DC
+Partition of Indegree
+Partitions - Max
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0   1283792   92.4200   1283792   92.4200         1
+         1    105292    7.5800   1389084  100.0000         2
+ ----------------------------------------------------------------
+       Sum   1389084  100.0000
+```
+Extract subnetwork [1]
+Remove ANONYM
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    105204   99.9164    105204   99.9164 BRASHERS_D(2004)16:305
+         1        88    0.0836    105292  100.0000 [ANONYMO(2002)25:2165
+ ----------------------------------------------------------------
+       Sum    105292  100.0000
+```
+Save as `CiteB` 
+
